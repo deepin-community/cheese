@@ -1,3 +1,9 @@
+cheese (41.0-3deepin1) unstable; urgency=medium
+
+  * fix: adapt to newer libgnome_desktop with api changes
+
+ -- sisungo <sisungo@icloud.com>  Tue, 11 Nov 2025 13:45:12 +0800
+
 cheese (41.0-3) unstable; urgency=medium
 
   * debian/patches/fix_ftbfs_meson60.patch: Fix FTBFS with meson 60
