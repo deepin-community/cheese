@@ -1,0 +1,19 @@
+--- cheese-41.0.orig/src/thumbview/cheese-thumb-view.c
++++ cheese-41.0/src/thumbview/cheese-thumb-view.c
+@@ -134,14 +134,14 @@ cheese_thumb_view_idle_append_item (gpoi
+ 
+   if (!thumb_loc)
+   {
+-    pixbuf = gnome_desktop_thumbnail_factory_generate_thumbnail (factory, uri, mime_type);
++    pixbuf = gnome_desktop_thumbnail_factory_generate_thumbnail (factory, uri, mime_type, NULL, NULL);
+     if (!pixbuf)
+     {
+       g_warning ("could not generate thumbnail for %s (%s)\n", filename, mime_type);
+     }
+     else
+     {
+-      gnome_desktop_thumbnail_factory_save_thumbnail (factory, pixbuf, uri, mtime.tv_sec);
++      gnome_desktop_thumbnail_factory_save_thumbnail (factory, pixbuf, uri, mtime.tv_sec, NULL, NULL);
+     }
+   }
+   else
